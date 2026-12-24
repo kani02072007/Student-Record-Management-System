@@ -25,6 +25,5 @@ Project Link
 https://colab.research.google.com/drive/1jr--oFWbbkp-NzTATqI0finOFUnT5SR6?usp=sharing#
 
 Developed By
-kanimozhi. N
+ kanimozhi. N
 
-Your Name
